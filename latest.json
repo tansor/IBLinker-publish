@@ -1,0 +1,9 @@
+{
+  "versionName": "20261209.1603",
+  "versionCode": 3649443,
+  "downloadUrl": "https://raw.githubusercontent.com/tansor/IBLinker-publish/main/IBLinker_release_20261209_1603.apk",
+  "fileName": "IBLinker_release_20261209_1603.apk",
+  "releaseNotes": "合并远端加固；Flex 历史订单；自动识别模拟/实盘；修复 Flutter 测试",
+  "publishedAt": "2026-12-09T16:04:00+08:00",
+  "size": 7951309
+}
